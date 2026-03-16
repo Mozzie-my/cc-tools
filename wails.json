@@ -1,0 +1,18 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "cc-tool",
+  "outputfilename": "cc-tool",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "wailsjsdir": "./frontend/wailsjs",
+  "author": {
+    "name": "cc-tool"
+  },
+  "info": {
+    "companyName": "cc-tool",
+    "productName": "CC Tool",
+    "productVersion": "1.0.0"
+  }
+}
